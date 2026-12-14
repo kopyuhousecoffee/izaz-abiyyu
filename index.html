@@ -3,8 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Kopyu' House Coffee - Katalog Toko Online</title>
-   <link rel="icon" href="data:,">
+  <title>Katalog Toko Online Mahasiswa</title>
   <script src="https://cdn.tailwindcss.com"></script>
 </head>
 <body class="bg-slate-50 text-slate-800 antialiased min-h-screen flex flex-col">
@@ -14,17 +13,10 @@
     <div class="max-w-6xl mx-auto px-4 py-3.5 flex justify-between items-center">
       <div class="flex items-center space-x-2">
         <span class="text-2xl">🛍️</span>
-        <h1 class="text-xl font-bold text-slate-900 tracking-tight">Kopyu' House Coffee</h1>
-         <p class="text-[11px] text-slate-500">Belanja Praktis &bull; Konfirmasi via WhatsApp</p>
+        <h1 class="text-xl font-bold text-slate-900 tracking-tight">KaryaMahasiswa</h1>
       </div>
       <button onclick="toggleCart()" class="relative p-2.5 bg-indigo-50 text-indigo-600 rounded-full hover:bg-indigo-100 transition">
         🛒 <span id="cart-count" class="absolute -top-1 -right-1 bg-red-500 text-white text-xs font-bold rounded-full w-5 h-5 flex items-center justify-center">0</span>
-      </button>
-    </div>
-   </div>
-     <button onclick="toggleCart()" class="relative inline-flex items-center gap-2 px-3.5 py-2 bg-indigo-50 text-indigo-700 font-semibold text-sm rounded-full hover:bg-indigo-100 transition">
-        <span>🛒 Keranjang</span>
-        <span id="cart-count" class="bg-red-500 text-white text-xs font-bold rounded-full min-w-[20px] h-5 px-1.5 flex items-center justify-center">0</span>
       </button>
     </div>
   </header>
@@ -32,8 +24,8 @@
   <!-- Banner & Katalog Produk -->
   <main class="max-w-6xl mx-auto px-4 py-8 flex-1 w-full">
     <div class="bg-gradient-to-r from-indigo-600 via-indigo-700 to-purple-700 rounded-2xl p-6 md:p-10 text-white mb-8 shadow-lg">
-      <h2 class="text-2xl md:text-4xl font-extrabold mb-2">welcome to our shop</h2>
-      <p class="text-indigo-100 max-w-xl text-sm md:text-base">Belanja mudah, cepat, dan terhubung langsung ke WhatsApp.</p>
+      <h2 class="text-2xl md:text-4xl font-extrabold mb-2">Produk Kreatif & Inovatif Mahasiswa</h2>
+      <p class="text-indigo-100 max-w-xl text-sm md:text-base">Dukung wirausaha muda! Belanja mudah, cepat, dan terhubung langsung ke WhatsApp.</p>
     </div>
 
     <div id="product-loading" class="text-center py-16 text-slate-500">
@@ -89,16 +81,9 @@
 
   <!-- Logika JavaScript -->
   <script>
-    const API_URL = "https://script.google.com/macros/s/AKfycbxaFuLLtj7fo3MMcVmamMHbZ3TZkg3xApavhasyzUGrbukGMdwXL2XdD1gyj7GH39K9-g/exec";
-    const WA_ADMIN = "6281239265812";
-    const LOCAL_PHOTOS = {
-      1: "https://ibb.co.com/Q7SJmn9n",
-      2: "https://ibb.co.com/2Y17sdrz",
-      3: "https://ibb.co.com/gZz9JsxZ",
-      4: "https://ibb.co.com/p686whvj",
-      5: "https://ibb.co.com/SDPkFZnr",
-      6: "https://ibb.co.com/q3w9Qn03",
-      7: "https://ibb.co.com/39Bqs4HF",
+    // 1. Masukkan URL Apps Script Anda (/exec) dan Nomor WhatsApp Admin di bawah ini:
+    const API_URL = "https://script.google.com/macros/s/AKfycbyA2FN6_sXtGTBXnJaasGQbVTWJwuuyOPGCv1GIOb2qo6m2m4aKJkZZ1xk_ChJqEIcgig/exec";
+    const WA_ADMIN = "6281239265812"; // Format: 628xxxxxxxxxx (awalan 62)
 
     let products = [];
     let cart = [];
